@@ -466,6 +466,10 @@ def move_browser(group_id: str, browser_ids: List[str]) -> str:
     else:
         return f"Failed to move browsers, error: {response.text}"
 
+def main():
+    """Entry point for the MCP server."""
+    mcp.run(transport='stdio')
+
 if __name__ == "__main__":
     # Initialize and run the server
-    mcp.run(transport='stdio')
+    main()
